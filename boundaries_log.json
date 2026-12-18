@@ -1,0 +1,44 @@
+[
+  {
+    "task": "стоимость -1 час",
+    "tool": "price",
+    "arg": -1,
+    "status": "refused",
+    "result": "Допустимо 1–8 часов"
+  },
+  {
+    "task": "стоимость 0 часов",
+    "tool": "price",
+    "arg": 0,
+    "status": "refused",
+    "result": "Допустимо 1–8 часов"
+  },
+  {
+    "task": "стоимость 1 час",
+    "tool": "price",
+    "arg": 1,
+    "status": "ok",
+    "result": 200
+  },
+  {
+    "task": "стоимость 8 часов",
+    "tool": "price",
+    "arg": 8,
+    "status": "ok",
+    "result": 1600
+  },
+  {
+    "task": "стоимость 9 часов",
+    "tool": "price",
+    "arg": 9,
+    "status": "refused",
+    "result": "Допустимо 1–8 часов"
+  },
+  {
+    "task": "стоимость сеанса",
+    "tool": "price",
+    "arg": null,
+    "status": "refused",
+    "result": "Допустимо 1–8 часов"
+  }
+]
